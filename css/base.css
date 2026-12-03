@@ -10,12 +10,32 @@ body {
 }
 
 .app-layout {
-    display: flex;
-    flex-direction: column;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+        "header"
+        "sidebar"
+        "contenido"
+        "footer";
     min-height: 100vh;
 }
 
+.header {
+    grid-area: header;
+}
+
+.sidebar {
+    grid-area: sidebar;
+}
+
+.catalog {
+    grid-area: contenido;
+}
+
+.footer {
+    grid-area: footer;
+}
+
 .main-wrapper {
-    display: flex;
-    flex: 1;
+    display: contents;
 }

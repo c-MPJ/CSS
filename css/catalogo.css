@@ -1,6 +1,4 @@
-
 .catalog {
-    flex: 1;
     min-width: 0;
     background-color: var(--color-fondo);
     padding: var(--espaciado-grande);
